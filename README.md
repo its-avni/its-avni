@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Avni 👋
 
-<!--
-**its-avni/its-avni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Electrical Engineering undergraduate currently **exploring the intersection of technology, engineering, and intelligent systems**.
 
-Here are some ideas to get you started:
+### 🌐 Exploring the Tech Space
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently exploring:
+
+- 🤖 **Artificial Intelligence & Machine Learning**
+- 🌐 **Internet of Things (IoT)**
+- ⚡ **Embedded Systems**
+- ⚙️ **Automation & Smart Systems**
+- 💻 **Software Development**
+- 🧠 **Intelligent & Connected Systems**
+
+I'm interested in understanding how emerging technologies can be combined with engineering to create **practical, intelligent, and impactful solutions**.
+
+### 🚀 Currently Exploring
+
+`AI/ML` • `IoT` • `Embedded Systems` • `Python` • `C/C++` • `Automation` • `CAD` • `Emerging Technologies`
+
+> **Exploring. Learning. Building.**
